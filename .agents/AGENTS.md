@@ -1,0 +1,2 @@
+- All user interface should be built using gpui-component with no custom themes / styling
+- at the end of every task, run `cargo check`
